@@ -1,0 +1,11 @@
+{
+  "id": "YMEfgWNyLHL9okii61ggo6baNQnffIoY9jHt7WgE3u4",
+  "rawId": "YMEfgWNyLHL9okii61ggo6baNQnffIoY9jHt7WgE3u4",
+  "type": "public-key",
+  "authenticatorAttachment": "platform",
+  "response": {
+    "clientDataJSON": "eyJ0eXBlIjoid2ViYXV0aG4uY3JlYXRlIiwiY2hhbGxlbmdlIjoiY21GdVpIQnRJR05vWVd4c1pXNW5aUSIsIm9yaWdpbiI6Imh0dHA6Ly9sb2NhbGhvc3Q6ODUwMCIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+    "attestationObject": "o2NmbXRkbm9uZWdhdHRTdG10oGhhdXRoRGF0YVkBZ0mWDeWIDoxodDQXD2R2YFuP5K65ooYyx5lc87qDHZdjRQAAAAAAAAAAAAAAAAAAAAAAAAAAACBgwR-BY3Iscv2iSKLrWCCjpto1Cd98ihj2Me3taATe7qQBAwM5AQAgWQEA7rBkzoXHoE9RTqHIQe2vSc5B95qCv7Dyto5fzZxzYTZijjCpaTbfxTjW6MKHCD-qCkwyBX7IV9_yeTrIXIUCym84OJLrcRTvw7gN9jGcZsltsOi31dtCbzGcAZawJytzGfvyEwZqsZIQWP9pUkCvCrpqPGIVi0LeUBWNw2gd7B941AypQIHx_2FC_irmzmd2NS4-NR7TCPXea_faYyKuHvF8H3fC5bXW1Pa8T8q-PcrbIv6yvsQ3R8KvjP47eDcZZyYC59uL2E5KNGq988U4BHFMC9KfGLhq0O0wqQHxq__7n57ljLo2O-vFk96WfN06GEb1dCVjrVc5Qg3K5OgGVSFDAQAB",
+    "transports": ["internal"]
+  }
+}

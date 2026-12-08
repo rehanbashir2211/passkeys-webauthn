@@ -1,0 +1,11 @@
+{
+  "id": "BqUUviV2grV9HJYvEWLnMqqLAIh99UjCkSQuiqRxJ6c",
+  "rawId": "BqUUviV2grV9HJYvEWLnMqqLAIh99UjCkSQuiqRxJ6c",
+  "type": "public-key",
+  "response": {
+    "clientDataJSON": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiY21GdVpIQnRJR05vWVd4c1pXNW5aUSIsIm9yaWdpbiI6Imh0dHA6Ly9sb2NhbGhvc3Q6ODUwMCIsImNyb3NzT3JpZ2luIjpmYWxzZSwib3RoZXJfa2V5c19jYW5fYmVfYWRkZWRfaGVyZSI6ImRvIG5vdCBjb21wYXJlIGNsaWVudERhdGFKU09OIGFnYWluc3QgYSB0ZW1wbGF0ZS4gU2VlIGh0dHBzOi8vZ29vLmdsL3lhYlBleCJ9",
+    "authenticatorData": "SZYN5YgOjGh0NBcPZHZgW4_krrmihjLHmVzzuoMdl2MFAAAAAQ",
+    "signature": "aGiKClMHQ48o0DttLLrN2R54QE09fR_5pmTDLbGO2dH0wYTM5Xfefb9CORhTCGN58wa-lxlOKm2ZilrMe9jUjI3eJ7-bPqRDtHRWeMKWqsFH26KWGtbMqsz_Xc9fcHI4qxhT5M5-1HXpFaPi9ql3wYwYA-MGlpsO5X7yRhxO-a33XyfQLv-rBk4Om-TonPtLoLdJkmbtxVnFKBxu9XEUAk-TOk-9qS28bASYyd04BW_BtxabZ4IBWljKzHGvMwIAa36ia0gRqlzUq1A7717Rf-SPM4VcnW6PZud8Ey-90DzFMZWToXjwc-fZV_Rd7E7vEg0VbZzeE7c7AIjblfuvgw",
+    "userHandle": "MjIx"
+  }
+}
